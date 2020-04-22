@@ -11,6 +11,7 @@ inputs:
 
 params:
   VENDIR_GITHUB_API_TOKEN:
+  REPO_DIR: cf-for-k8s
 
 run:
-  path: cf-for-k8s-repo/ci/tasks/check-vendir-sync.sh
+  path: cf-for-k8s/ci/tasks/check-vendir-sync.sh
